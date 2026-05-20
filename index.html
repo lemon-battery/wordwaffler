@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>wordwaffler</title>
+      <style>
+         body {
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+         }
+      </style>
+   <script defer src="runtime.bundle.js"></script><script defer src="main.bundle.js"></script></head>
+   <body>
+      <h1>Wordwaffler</h1>
+      <label for="specialLetterInput">Special Letter:</label>
+      <input type="text" name="form" id="specialLetterInput" />
+      <label for="normalLetterInput">Normal Letters:</label>
+      <input type="text" name="form" id="normalLetterInput" />
+      <label for="allowDuplicatesInput">Allow Duplicates?</label>
+      <input type="checkbox" name="form" id="allowDuplicatesInput" />
+      <button type="button" id="submit">Go!</button>
+      <p>Longest word(s):</p>
+      <pre id="longestWords"></pre>
+      <p>Words:</p>
+      <pre id="output"></pre>
+   </body>
+</html>
